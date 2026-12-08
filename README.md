@@ -2,6 +2,10 @@
 
 # Laravel Rust Tawk To
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-tawk-to?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-tawk-to/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tawk-to/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-tawk-to/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-tawk-to?style=flat-square)](LICENSE.md)
+
 [Tawk.to live chat](https://www.tawk.to) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-tawk-to](https://github.com/jeffersongoncalves/laravel-tawk-to). The settings live in the same `settings` rows (group `tawk_to`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
